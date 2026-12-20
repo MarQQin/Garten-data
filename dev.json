@@ -1,13 +1,13 @@
 {
-  "schemaVersion": 8,
+  "schemaVersion": 10,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 84,
+  "revision": 85,
   "createdAt": 1797779893797,
-  "updated": 1797792467896,
-  "appVersion": "1.5.0",
-  "bioTime": 989170899,
-  "lastSeen": 1797792467896,
+  "updated": 1797793632197,
+  "appVersion": "1.7.0",
+  "bioTime": 989753049,
+  "lastSeen": 1797793632197,
   "lastShoot": 3,
   "plants": [
     {
@@ -1051,7 +1051,12 @@
             }
           ]
         }
-      ]
+      ],
+      "life": {
+        "since": 989170899,
+        "tips": [],
+        "trims": []
+      }
     },
     {
       "id": "d93a35b1-9027-46df-bd4c-66b5746d45f0",
@@ -1204,11 +1209,13 @@
       "cuts": [
         {
           "id": "schild-2",
-          "after": 15
+          "after": 15,
+          "at": 1052131756
         },
         {
           "id": "bluete-1",
-          "after": 15
+          "after": 15,
+          "at": 1052131756
         }
       ],
       "vines": [
@@ -1226,7 +1233,14 @@
           "delay": 345600000,
           "duration": 108000000
         }
-      ]
+      ],
+      "cycle": {
+        "last": 1053110042,
+        "credit": 12717718,
+        "serial": 0,
+        "leafIndex": 0,
+        "nextLeaf": 1176020666
+      }
     }
   ],
   "objects": [
@@ -1298,9 +1312,9 @@
         0,
         0
       ],
-      "reserve": 79
+      "reserve": 75
     }
   ],
-  "kresseTime": 1052131756,
-  "soilRemainder": 221714
+  "kresseTime": 1053296057,
+  "soilRemainder": 186015
 }
