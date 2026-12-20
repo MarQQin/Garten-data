@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 1,
+  "revision": 3,
   "createdAt": 1797779893797,
-  "updated": 1797780003690,
+  "updated": 1797780053821,
   "appVersion": "0.6.0",
-  "bioTime": 109893,
-  "lastSeen": 1797780003690,
-  "lastShoot": 0,
+  "bioTime": 160024,
+  "lastSeen": 1797780053821,
+  "lastShoot": 2,
   "plants": [
     {
       "id": "b1",
@@ -218,8 +218,70 @@
           "color": "#8eb63d"
         }
       ],
-      "cuts": [],
-      "shoots": []
+      "cuts": [
+        "east",
+        "lower-r"
+      ],
+      "shoots": [
+        {
+          "id": "trieb-1",
+          "source": "east",
+          "parent": "b1",
+          "x": 460,
+          "y": 239,
+          "dx": 45.692410584041625,
+          "dy": -38,
+          "born": 157324,
+          "duration": 7200000,
+          "pair": [
+            {
+              "id": "trieb-1-l",
+              "side": -1,
+              "length": 68.42443808209183,
+              "width": 46.47595462738949,
+              "angle": -37.257489746134986,
+              "color": "#8db73b"
+            },
+            {
+              "id": "trieb-1-r",
+              "side": 1,
+              "length": 84.47461491616274,
+              "width": 44.15291420254204,
+              "angle": -29.274238958642307,
+              "color": "#a3c84b"
+            }
+          ]
+        },
+        {
+          "id": "trieb-2",
+          "source": "lower-r",
+          "parent": "b1",
+          "x": 360,
+          "y": 405,
+          "dx": 44.142138887437305,
+          "dy": -38,
+          "born": 160024,
+          "duration": 7200000,
+          "pair": [
+            {
+              "id": "trieb-2-l",
+              "side": -1,
+              "length": 67.55173474128806,
+              "width": 49.810256506901055,
+              "angle": -41.04394223134607,
+              "color": "#8db73b"
+            },
+            {
+              "id": "trieb-2-r",
+              "side": 1,
+              "length": 83.39720338430624,
+              "width": 49.65298168949113,
+              "angle": -23.655319900547582,
+              "color": "#a3c84b"
+            }
+          ]
+        }
+      ]
     }
   ],
   "moisture": [
