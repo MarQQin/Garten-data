@@ -2,12 +2,12 @@
   "schemaVersion": 10,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 85,
+  "revision": 117,
   "createdAt": 1797779893797,
-  "updated": 1797793632197,
+  "updated": 1797793710385,
   "appVersion": "1.7.0",
-  "bioTime": 989753049,
-  "lastSeen": 1797793632197,
+  "bioTime": 1558192552,
+  "lastSeen": 1797793710385,
   "lastShoot": 3,
   "plants": [
     {
@@ -233,7 +233,8 @@
         "stem-b-4",
         "stem-b-5",
         "a1L",
-        "branch:c1R"
+        "branch:c1R",
+        "c1L"
       ],
       "shoots": [
         {
@@ -596,7 +597,7 @@
           "dy": -128.27968700782984,
           "born": 17436752,
           "duration": 10800000,
-          "pinchedAt": null,
+          "pinchedAt": 1558192547,
           "pair": [
             {
               "id": "c1L-l",
@@ -1050,11 +1051,238 @@
               "color": "#a1c949"
             }
           ]
+        },
+        {
+          "id": "c1Ll",
+          "parent": "c1L",
+          "x": 455,
+          "y": 173.72031299217016,
+          "dx": -60.48,
+          "dy": -72.26629099591669,
+          "born": 1558192547,
+          "duration": 7200000,
+          "pinchedAt": null,
+          "pair": [
+            {
+              "id": "c1Ll-l",
+              "side": -1,
+              "length": 63.91094426737506,
+              "width": 36.020296898577286,
+              "angle": -21.81084917706329,
+              "color": "#81ac37"
+            },
+            {
+              "id": "c1Ll-r",
+              "side": 1,
+              "length": 57.7990188745763,
+              "width": 36.093095563971104,
+              "angle": -39.9313785631471,
+              "color": "#a1c949"
+            }
+          ]
+        },
+        {
+          "id": "c1Lr",
+          "parent": "c1L",
+          "x": 455,
+          "y": 173.72031299217016,
+          "dx": 67.52,
+          "dy": -73.22297560088244,
+          "born": 1558192547,
+          "duration": 7200000,
+          "pinchedAt": null,
+          "pair": [
+            {
+              "id": "c1Lr-l",
+              "side": -1,
+              "length": 61.19453736644131,
+              "width": 38.01229292921384,
+              "angle": -33.220925107009755,
+              "color": "#81ac37"
+            },
+            {
+              "id": "c1Lr-r",
+              "side": 1,
+              "length": 56.37738154399587,
+              "width": 36.88586176101756,
+              "angle": -24.82710375333892,
+              "color": "#a1c949"
+            }
+          ]
         }
       ],
       "life": {
         "since": 989170899,
-        "tips": [],
+        "tips": [
+          {
+            "id": "c1L",
+            "start": 989170899,
+            "round": 0,
+            "period": 108000000,
+            "lean": 23,
+            "bud": 1421170899,
+            "seenAt": 1521230932,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1205170899,
+                "size": 45.54930694784134,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1313170899,
+                "size": 58.39654736902735,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "a1R",
+            "start": 989170899,
+            "round": 0,
+            "period": 129600000,
+            "lean": -14,
+            "bud": 1507570899,
+            "seenAt": null,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1248370899,
+                "size": 45.677443862165724,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1377970899,
+                "size": 58.56082546431503,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "b5L",
+            "start": 989170899,
+            "round": 0,
+            "period": 108000000,
+            "lean": -13,
+            "bud": 1421170899,
+            "seenAt": 1521230932,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1205170899,
+                "size": 43.987104071605486,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1313170899,
+                "size": 56.39372316872498,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "b5R",
+            "start": 989170899,
+            "round": 0,
+            "period": 108000000,
+            "lean": -19,
+            "bud": 1421170899,
+            "seenAt": 1521230932,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1205170899,
+                "size": 42.92461816062201,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1313170899,
+                "size": 55.03156174438719,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "a1Ll",
+            "start": 989170899,
+            "round": 0,
+            "period": 129600000,
+            "lean": -25,
+            "bud": 1507570899,
+            "seenAt": null,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1248370899,
+                "size": 39.18193681856982,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1377970899,
+                "size": 50.23325233149976,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "a1Lr",
+            "start": 989170899,
+            "round": 0,
+            "period": 129600000,
+            "lean": -18,
+            "bud": 1507570899,
+            "seenAt": null,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1248370899,
+                "size": 40.751394128380866,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1377970899,
+                "size": 52.24537708766778,
+                "angle": 16
+              }
+            ]
+          },
+          {
+            "id": "trieb-2",
+            "start": 989170899,
+            "round": 0,
+            "period": 108000000,
+            "lean": -25,
+            "bud": 1421170899,
+            "seenAt": 1521230932,
+            "count": 3,
+            "nodes": [
+              {
+                "number": 2,
+                "born": 1205170899,
+                "size": 43.73299307150989,
+                "angle": 34
+              },
+              {
+                "number": 3,
+                "born": 1313170899,
+                "size": 56.06793983526909,
+                "angle": 16
+              }
+            ]
+          }
+        ],
         "trims": []
       }
     },
@@ -1070,34 +1298,34 @@
       "germination": 480000,
       "leaves": [
         {
-          "id": "schild-0",
+          "id": "schild-0-3",
           "dx": -51.984214977304234,
           "dy": -81.14591512088765,
           "radius": 35.738734934373454,
-          "angle": -4.29284416811597,
+          "angle": -14,
           "color": "#73a946",
-          "delay": 0,
-          "duration": 1200000
+          "delay": 1175618952,
+          "duration": 28800000
         },
         {
-          "id": "schild-1",
+          "id": "schild-1-5",
           "dx": 45.58715999201254,
           "dy": -111.31014169951186,
           "radius": 39.158438754703965,
-          "angle": 12.86767567473219,
+          "angle": 20,
           "color": "#8db644",
-          "delay": 180000,
-          "duration": 1800000
+          "delay": 1305218952,
+          "duration": 28800000
         },
         {
-          "id": "schild-2",
+          "id": "schild-2-7",
           "dx": -86.94395987445336,
           "dy": -184.84167249985103,
           "radius": 60.127617920901734,
-          "angle": -14.421667585559799,
+          "angle": -5,
           "color": "#4d9351",
-          "delay": 3900000,
-          "duration": 3900000
+          "delay": 1434818952,
+          "duration": 28800000
         },
         {
           "id": "schild-3",
@@ -1173,15 +1401,15 @@
           "seenAt": 177248729
         },
         {
-          "id": "bluete-1",
-          "dx": -96,
-          "dy": -267,
+          "dx": -99,
+          "dy": -272,
           "angle": -24,
-          "color": "#ef5623",
-          "radius": 37,
-          "delay": 129600000,
+          "radius": 36,
+          "color": "#e64a1c",
+          "delay": 1152848952,
           "duration": 21600000,
-          "seenAt": 177248729
+          "seenAt": 1190018871,
+          "id": "bluete-1-2"
         },
         {
           "id": "bluete-2",
@@ -1204,18 +1432,46 @@
           "delay": 518400000,
           "duration": 21600000,
           "seenAt": 798241756
+        },
+        {
+          "dx": 12,
+          "dy": -222,
+          "angle": -21,
+          "radius": 38,
+          "color": "#e64a1c",
+          "delay": 1259198952,
+          "duration": 21600000,
+          "seenAt": 1286888871,
+          "id": "bluete-4-4"
+        },
+        {
+          "dx": 118,
+          "dy": -402,
+          "angle": -18,
+          "radius": 40,
+          "color": "#ed5425",
+          "delay": 1365698952,
+          "duration": 21600000,
+          "seenAt": 1393228871,
+          "id": "bluete-5-6"
+        },
+        {
+          "dx": 191,
+          "dy": -121,
+          "angle": -15,
+          "radius": 35,
+          "color": "#ff7520",
+          "delay": 1478048952,
+          "duration": 21600000,
+          "seenAt": 1513580932,
+          "id": "bluete-6-8"
         }
       ],
       "cuts": [
         {
-          "id": "schild-2",
+          "id": "schild-3",
           "after": 15,
-          "at": 1052131756
-        },
-        {
-          "id": "bluete-1",
-          "after": 15,
-          "at": 1052131756
+          "at": 1550534432
         }
       ],
       "vines": [
@@ -1235,11 +1491,11 @@
         }
       ],
       "cycle": {
-        "last": 1053110042,
-        "credit": 12717718,
-        "serial": 0,
-        "leafIndex": 0,
-        "nextLeaf": 1176020666
+        "last": 1550510042,
+        "credit": 753300000,
+        "serial": 8,
+        "leafIndex": 3,
+        "nextLeaf": 1564898952
       }
     }
   ],
@@ -1287,7 +1543,7 @@
         0,
         0
       ],
-      "reserve": 0
+      "reserve": 60
     },
     {
       "id": "anzucht",
@@ -1312,9 +1568,9 @@
         0,
         0
       ],
-      "reserve": 75
+      "reserve": 51
     }
   ],
-  "kresseTime": 1053296057,
-  "soilRemainder": 186015
+  "kresseTime": 1550542552,
+  "soilRemainder": 32510
 }
