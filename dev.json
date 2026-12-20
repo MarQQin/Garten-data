@@ -2,12 +2,12 @@
   "schemaVersion": 4,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 18,
+  "revision": 19,
   "createdAt": 1797779893797,
-  "updated": 1797786085914,
+  "updated": 1797786841304,
   "appVersion": "1.1.1",
-  "bioTime": 13287315,
-  "lastSeen": 1797786085914,
+  "bioTime": 14042705,
+  "lastSeen": 1797786841304,
   "lastShoot": 2,
   "plants": [
     {
