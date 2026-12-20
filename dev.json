@@ -1,13 +1,13 @@
 {
-  "schemaVersion": 10,
+  "schemaVersion": 11,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 117,
+  "revision": 118,
   "createdAt": 1797779893797,
-  "updated": 1797793710385,
-  "appVersion": "1.7.0",
-  "bioTime": 1558192552,
-  "lastSeen": 1797793710385,
+  "updated": 1797797095372,
+  "appVersion": "1.8.0",
+  "bioTime": 1561577539,
+  "lastSeen": 1797797095372,
   "lastShoot": 3,
   "plants": [
     {
@@ -1491,12 +1491,49 @@
         }
       ],
       "cycle": {
-        "last": 1550510042,
-        "credit": 753300000,
+        "last": 1552610042,
+        "credit": 776400000,
         "serial": 8,
         "leafIndex": 3,
         "nextLeaf": 1564898952
       }
+    },
+    {
+      "id": "e1",
+      "species": "walderdbeere",
+      "x": 996,
+      "y": 462,
+      "potId": "glasur",
+      "runner": {
+        "dx": 154,
+        "dy": 40
+      },
+      "fruit": [
+        {
+          "id": "beere-0",
+          "dx": -93,
+          "dy": -126,
+          "born": 0,
+          "seenAt": null,
+          "round": 0
+        },
+        {
+          "id": "beere-1",
+          "dx": 58,
+          "dy": -194,
+          "born": 64800000,
+          "seenAt": null,
+          "round": 0
+        },
+        {
+          "id": "beere-2",
+          "dx": 104,
+          "dy": -88,
+          "born": 129600000,
+          "seenAt": null,
+          "round": 0
+        }
+      ]
     }
   ],
   "objects": [
@@ -1543,7 +1580,7 @@
         0,
         0
       ],
-      "reserve": 60
+      "reserve": 49
     },
     {
       "id": "anzucht",
@@ -1568,9 +1605,35 @@
         0,
         0
       ],
-      "reserve": 51
+      "reserve": 40
+    },
+    {
+      "id": "glasur",
+      "x": 996,
+      "y": 462,
+      "reserve": 109,
+      "moisture": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
     }
   ],
-  "kresseTime": 1550542552,
-  "soilRemainder": 32510
+  "kresseTime": 1552668790,
+  "soilRemainder": 117497,
+  "berryTime": 3384987
 }
