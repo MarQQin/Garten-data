@@ -2,13 +2,13 @@
   "schemaVersion": 3,
   "instance": "test",
   "gardenId": "4a07dab1-d674-441f-b929-820ee78be051",
-  "revision": 1,
+  "revision": 2,
   "createdAt": 1797782247627,
-  "updated": 1797782433953,
+  "updated": 1797782465388,
   "appVersion": "0.7.0",
-  "bioTime": 186326,
-  "lastSeen": 1797782433953,
-  "lastShoot": 0,
+  "bioTime": 217761,
+  "lastSeen": 1797782465388,
+  "lastShoot": 1,
   "plants": [
     {
       "id": "b1",
@@ -218,8 +218,40 @@
           "color": "#8eb63d"
         }
       ],
-      "cuts": [],
-      "shoots": []
+      "cuts": [
+        "lower-r"
+      ],
+      "shoots": [
+        {
+          "id": "trieb-1",
+          "source": "lower-r",
+          "parent": "b1",
+          "x": 360,
+          "y": 405,
+          "dx": 37.380898810234456,
+          "dy": -38,
+          "born": 217760,
+          "duration": 7200000,
+          "pair": [
+            {
+              "id": "trieb-1-l",
+              "side": -1,
+              "length": 67.69005758659242,
+              "width": 45.62421946503812,
+              "angle": -42.36254154658985,
+              "color": "#8db73b"
+            },
+            {
+              "id": "trieb-1-r",
+              "side": 1,
+              "length": 83.56797232912643,
+              "width": 44.55919532578275,
+              "angle": -29.985769137902167,
+              "color": "#a3c84b"
+            }
+          ]
+        }
+      ]
     }
   ],
   "moisture": [
