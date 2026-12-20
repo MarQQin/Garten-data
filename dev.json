@@ -1,13 +1,13 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 5,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 19,
+  "revision": 20,
   "createdAt": 1797779893797,
-  "updated": 1797786841304,
-  "appVersion": "1.1.1",
-  "bioTime": 14042705,
-  "lastSeen": 1797786841304,
+  "updated": 1797786868139,
+  "appVersion": "1.2.0",
+  "bioTime": 14069540,
+  "lastSeen": 1797786868139,
   "lastShoot": 2,
   "plants": [
     {
@@ -282,7 +282,96 @@
           ]
         }
       ],
-      "potId": "topf"
+      "potId": "topf",
+      "axes": [
+        {
+          "id": "a",
+          "parent": "b1",
+          "x": 350,
+          "y": 148,
+          "dx": 6,
+          "dy": -86,
+          "born": 14069536,
+          "duration": 7200000,
+          "pinchedAt": null,
+          "pair": [
+            {
+              "id": "a-l",
+              "side": -1,
+              "length": 72.16566283769379,
+              "width": 46.86877291437054,
+              "angle": -34.33667055230158,
+              "color": "#81ac37"
+            },
+            {
+              "id": "a-r",
+              "side": 1,
+              "length": 77.54675768947683,
+              "width": 43.77569776599877,
+              "angle": -21.00506541520414,
+              "color": "#a1c949"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "parent": "b1",
+          "x": 261,
+          "y": 249,
+          "dx": -67,
+          "dy": -114,
+          "born": 14069536,
+          "duration": 14400000,
+          "pinchedAt": null,
+          "pair": [
+            {
+              "id": "b-l",
+              "side": -1,
+              "length": 66.84666232400171,
+              "width": 40.74228089285645,
+              "angle": -18.539914153197625,
+              "color": "#81ac37"
+            },
+            {
+              "id": "b-r",
+              "side": 1,
+              "length": 68.43276579281257,
+              "width": 42.337920828196175,
+              "angle": -36.980556899683975,
+              "color": "#a1c949"
+            }
+          ]
+        },
+        {
+          "id": "c",
+          "parent": "b1",
+          "x": 460,
+          "y": 206,
+          "dx": 63,
+          "dy": -99,
+          "born": 14069536,
+          "duration": 21600000,
+          "pinchedAt": null,
+          "pair": [
+            {
+              "id": "c-l",
+              "side": -1,
+              "length": 69.94657723779767,
+              "width": 44.63112394374817,
+              "angle": -39.771424929756265,
+              "color": "#81ac37"
+            },
+            {
+              "id": "c-r",
+              "side": 1,
+              "length": 65.70664669954982,
+              "width": 38.276208661714435,
+              "angle": -18.28876259623868,
+              "color": "#a1c949"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "d93a35b1-9027-46df-bd4c-66b5746d45f0",
