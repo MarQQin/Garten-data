@@ -2,19 +2,19 @@
   "schemaVersion": 11,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 118,
+  "revision": 128,
   "createdAt": 1797779893797,
-  "updated": 1797797095372,
+  "updated": 1797837677082,
   "appVersion": "1.8.0",
-  "bioTime": 1561577539,
-  "lastSeen": 1797797095372,
+  "bioTime": 1581959645,
+  "lastSeen": 1797837677082,
   "lastShoot": 3,
   "plants": [
     {
       "id": "b1",
       "species": "basilikum",
-      "x": 276,
-      "y": 491,
+      "x": 215,
+      "y": 459,
       "plantedAt": 0,
       "leaves": [
         {
@@ -1289,9 +1289,9 @@
     {
       "id": "d93a35b1-9027-46df-bd4c-66b5746d45f0",
       "species": "kapuzinerkresse",
-      "potId": "anzucht",
-      "x": 686.9165920911948,
-      "y": 504,
+      "potId": "glasur",
+      "x": 1037.9165920911948,
+      "y": 556,
       "plantedAt": 5703995,
       "coveredAt": 5708899,
       "wateredAt": 5711090,
@@ -1491,19 +1491,19 @@
         }
       ],
       "cycle": {
-        "last": 1552610042,
-        "credit": 776400000,
+        "last": 1572860042,
+        "credit": 999150000,
         "serial": 8,
-        "leafIndex": 3,
-        "nextLeaf": 1564898952
+        "leafIndex": 4,
+        "nextLeaf": 1694498952
       }
     },
     {
       "id": "e1",
       "species": "walderdbeere",
-      "x": 996,
-      "y": 462,
-      "potId": "glasur",
+      "x": 588,
+      "y": 563,
+      "potId": "anzucht",
       "runner": {
         "dx": 154,
         "dy": 40
@@ -1514,7 +1514,7 @@
           "dx": -93,
           "dy": -126,
           "born": 0,
-          "seenAt": null,
+          "seenAt": 3389951,
           "round": 0
         },
         {
@@ -1559,8 +1559,8 @@
   "pots": [
     {
       "id": "topf",
-      "x": 280,
-      "y": 492,
+      "x": 219,
+      "y": 460,
       "moisture": [
         0,
         0,
@@ -1580,38 +1580,13 @@
         0,
         0
       ],
-      "reserve": 49
-    },
-    {
-      "id": "anzucht",
-      "x": 659,
-      "y": 518,
-      "moisture": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "reserve": 40
+      "reserve": 0
     },
     {
       "id": "glasur",
-      "x": 996,
-      "y": 462,
-      "reserve": 109,
+      "x": 1010,
+      "y": 570,
+      "reserve": 0,
       "moisture": [
         0,
         0,
@@ -1631,9 +1606,34 @@
         0,
         0
       ]
+    },
+    {
+      "id": "anzucht",
+      "x": 588,
+      "y": 563,
+      "moisture": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reserve": 0
     }
   ],
-  "kresseTime": 1552668790,
-  "soilRemainder": 117497,
-  "berryTime": 3384987
+  "kresseTime": 1572959645,
+  "soilRemainder": 199207,
+  "berryTime": 32767093
 }
