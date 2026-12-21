@@ -2,13 +2,13 @@
   "schemaVersion": 15,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 214,
+  "revision": 216,
   "createdAt": 1797779893797,
-  "updated": 1797851163814,
+  "updated": 1797851187408,
   "appVersion": "2.3.0",
-  "bioTime": 492403306,
-  "lastSeen": 1797851163814,
-  "soilRemainder": 103306,
+  "bioTime": 492426900,
+  "lastSeen": 1797851187408,
+  "soilRemainder": 126900,
   "beds": [
     {
       "reserve": 259,
@@ -345,8 +345,8 @@
     {
       "id": "3f80b17e-d70d-4a77-9d12-e54196021e90",
       "slot": 10,
-      "age": 483338393,
-      "lastShoot": 0,
+      "age": 483361987,
+      "lastShoot": 1,
       "plant": {
         "id": "b1",
         "species": "basilikum",
@@ -555,8 +555,40 @@
             "color": "#8eb63d"
           }
         ],
-        "cuts": [],
-        "shoots": [],
+        "cuts": [
+          "base"
+        ],
+        "shoots": [
+          {
+            "id": "trieb-1",
+            "source": "base",
+            "parent": "b1",
+            "x": 354,
+            "y": 405,
+            "dx": -47.247191037756735,
+            "dy": -38,
+            "born": 483360817,
+            "duration": 7200000,
+            "pair": [
+              {
+                "id": "trieb-1-l",
+                "side": -1,
+                "length": 70.47490024879635,
+                "width": 37.612085722982734,
+                "angle": -25.883647809022776,
+                "color": "#8db73b"
+              },
+              {
+                "id": "trieb-1-r",
+                "side": 1,
+                "length": 57.084669201525045,
+                "width": 39.659784492488974,
+                "angle": -38.18320565179656,
+                "color": "#a3c84b"
+              }
+            ]
+          }
+        ],
         "axes": [
           {
             "id": "a",
@@ -731,7 +763,7 @@
     {
       "id": "09eb9079-889d-4f09-8c0e-0304ee0904f1",
       "slot": 11,
-      "age": 491073871,
+      "age": 491097465,
       "lastShoot": 0,
       "plant": {
         "id": "3fab3358-7ee2-4ba2-9208-aa60122a71d7",
@@ -911,7 +943,7 @@
     {
       "id": "7969399d-c239-4984-b939-8116d687919c",
       "slot": 12,
-      "age": 491071929,
+      "age": 491095523,
       "lastShoot": 0,
       "plant": {
         "id": "e1",
@@ -948,7 +980,9 @@
             "round": 1
           }
         ],
-        "pruned": {}
+        "pruned": {
+          "auslaeufer": 491074561
+        }
       },
       "x": 600,
       "y": 602
@@ -958,7 +992,7 @@
       "slot": 1,
       "x": 242.03384316991418,
       "y": 389.4476588149364,
-      "age": 437464912,
+      "age": 437488506,
       "lastShoot": 0,
       "plant": {
         "id": "e1",
@@ -1003,7 +1037,7 @@
       "slot": 0,
       "x": 317.4808313620505,
       "y": 460.55236554646314,
-      "age": 481294195,
+      "age": 481317789,
       "lastShoot": 0,
       "plant": {
         "species": "winde",
@@ -1063,5 +1097,5 @@
     "sound": true
   },
   "wet": [],
-  "calendar": 1798331993715
+  "calendar": 1798332017309
 }
