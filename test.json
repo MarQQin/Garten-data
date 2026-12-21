@@ -2,13 +2,13 @@
   "schemaVersion": 15,
   "instance": "test",
   "gardenId": "4a07dab1-d674-441f-b929-820ee78be051",
-  "revision": 7,
+  "revision": 9,
   "createdAt": 1797782247627,
-  "updated": 1797851653797,
-  "appVersion": "2.3.0",
-  "bioTime": 0,
-  "lastSeen": 1797851653797,
-  "soilRemainder": 0,
+  "updated": 1797856164253,
+  "appVersion": "2.4.0",
+  "bioTime": 4510456,
+  "lastSeen": 1797856164253,
+  "soilRemainder": 10456,
   "beds": [
     {
       "reserve": 360,
@@ -345,6 +345,6 @@
   "settings": {
     "sound": true
   },
-  "calendar": 1797851653797,
+  "calendar": 1797856164253,
   "wet": []
 }
