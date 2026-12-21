@@ -2,13 +2,13 @@
   "schemaVersion": 13,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 154,
+  "revision": 156,
   "createdAt": 1797779893797,
-  "updated": 1797841822169,
+  "updated": 1797841842159,
   "appVersion": "2.1.0",
-  "bioTime": 2231760,
-  "lastSeen": 1797841822169,
-  "soilRemainder": 131760,
+  "bioTime": 2251750,
+  "lastSeen": 1797841842159,
+  "soilRemainder": 151750,
   "beds": [
     {
       "reserve": 360,
@@ -345,7 +345,7 @@
     {
       "id": "3f80b17e-d70d-4a77-9d12-e54196021e90",
       "slot": 10,
-      "age": 906360,
+      "age": 926350,
       "lastShoot": 0,
       "plant": {
         "id": "b1",
@@ -658,7 +658,7 @@
     {
       "id": "09eb9079-889d-4f09-8c0e-0304ee0904f1",
       "slot": 11,
-      "age": 902325,
+      "age": 922315,
       "lastShoot": 0,
       "plant": {
         "id": "3fab3358-7ee2-4ba2-9208-aa60122a71d7",
@@ -838,7 +838,7 @@
     {
       "id": "7969399d-c239-4984-b939-8116d687919c",
       "slot": 12,
-      "age": 900383,
+      "age": 920373,
       "lastShoot": 0,
       "plant": {
         "id": "e1",
@@ -878,6 +878,50 @@
       },
       "x": 600,
       "y": 602
+    },
+    {
+      "id": "9ffb5870-7098-4cd4-be48-41df9d96003d",
+      "slot": 0,
+      "x": 632.8384540708659,
+      "y": 368.2790770703304,
+      "age": 9520,
+      "lastShoot": 0,
+      "plant": {
+        "id": "e1",
+        "species": "walderdbeere",
+        "x": 996,
+        "y": 462,
+        "runner": {
+          "dx": 154,
+          "dy": 40
+        },
+        "fruit": [
+          {
+            "id": "beere-0",
+            "dx": -93,
+            "dy": -126,
+            "born": 0,
+            "seenAt": 9510,
+            "round": 0
+          },
+          {
+            "id": "beere-1",
+            "dx": 58,
+            "dy": -194,
+            "born": 64800000,
+            "seenAt": null,
+            "round": 0
+          },
+          {
+            "id": "beere-2",
+            "dx": 104,
+            "dy": -88,
+            "born": 129600000,
+            "seenAt": null,
+            "round": 0
+          }
+        ]
+      }
     }
   ],
   "settings": {
