@@ -1,14 +1,14 @@
 {
-  "schemaVersion": 14,
+  "schemaVersion": 15,
   "instance": "dev",
   "gardenId": "3ddf169f-f239-45ea-8102-93d494aff6ba",
-  "revision": 208,
+  "revision": 214,
   "createdAt": 1797779893797,
-  "updated": 1797851062744,
+  "updated": 1797851163814,
   "appVersion": "2.3.0",
-  "bioTime": 492302236,
-  "lastSeen": 1797851062744,
-  "soilRemainder": 2236,
+  "bioTime": 492403306,
+  "lastSeen": 1797851163814,
+  "soilRemainder": 103306,
   "beds": [
     {
       "reserve": 259,
@@ -345,7 +345,7 @@
     {
       "id": "3f80b17e-d70d-4a77-9d12-e54196021e90",
       "slot": 10,
-      "age": 483237323,
+      "age": 483338393,
       "lastShoot": 0,
       "plant": {
         "id": "b1",
@@ -731,7 +731,7 @@
     {
       "id": "09eb9079-889d-4f09-8c0e-0304ee0904f1",
       "slot": 11,
-      "age": 490972801,
+      "age": 491073871,
       "lastShoot": 0,
       "plant": {
         "id": "3fab3358-7ee2-4ba2-9208-aa60122a71d7",
@@ -911,7 +911,7 @@
     {
       "id": "7969399d-c239-4984-b939-8116d687919c",
       "slot": 12,
-      "age": 490970859,
+      "age": 491071929,
       "lastShoot": 0,
       "plant": {
         "id": "e1",
@@ -927,27 +927,28 @@
             "id": "beere-0",
             "dx": -93,
             "dy": -126,
-            "born": 0,
-            "seenAt": 2585,
-            "round": 0
+            "born": 534248246,
+            "seenAt": null,
+            "round": 1
           },
           {
             "id": "beere-1",
             "dx": 58,
             "dy": -194,
-            "born": 64800000,
-            "seenAt": 73107648,
-            "round": 0
+            "born": 534245861,
+            "seenAt": null,
+            "round": 1
           },
           {
             "id": "beere-2",
             "dx": 104,
             "dy": -88,
-            "born": 129600000,
-            "seenAt": 149427648,
-            "round": 0
+            "born": 534247309,
+            "seenAt": null,
+            "round": 1
           }
-        ]
+        ],
+        "pruned": {}
       },
       "x": 600,
       "y": 602
@@ -957,7 +958,7 @@
       "slot": 1,
       "x": 242.03384316991418,
       "y": 389.4476588149364,
-      "age": 437363842,
+      "age": 437464912,
       "lastShoot": 0,
       "plant": {
         "id": "e1",
@@ -973,17 +974,17 @@
             "id": "beere-0",
             "dx": -93,
             "dy": -126,
-            "born": 0,
-            "seenAt": 18759,
-            "round": 0
+            "born": 480643844,
+            "seenAt": null,
+            "round": 1
           },
           {
             "id": "beere-1",
             "dx": 58,
             "dy": -194,
-            "born": 64800000,
-            "seenAt": 71836837,
-            "round": 0
+            "born": 480646074,
+            "seenAt": null,
+            "round": 1
           },
           {
             "id": "beere-2",
@@ -993,7 +994,8 @@
             "seenAt": 142807324,
             "round": 0
           }
-        ]
+        ],
+        "pruned": {}
       }
     },
     {
@@ -1001,7 +1003,7 @@
       "slot": 0,
       "x": 317.4808313620505,
       "y": 460.55236554646314,
-      "age": 481193125,
+      "age": 481294195,
       "lastShoot": 0,
       "plant": {
         "species": "winde",
@@ -1061,5 +1063,5 @@
     "sound": true
   },
   "wet": [],
-  "calendar": 1798331892645
+  "calendar": 1798331993715
 }
